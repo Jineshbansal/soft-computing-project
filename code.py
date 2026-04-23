@@ -840,4 +840,3 @@ result_df
 
 
 result_df.style.background_gradient(cmap='GnBu', low=1, high=0.75, axis=0).set_properties(**{'font-size':'15pt'})
-
